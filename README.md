@@ -1,3 +1,3 @@
 # DocMeter-AI
 
-https://doc-meter-ai.vercel.app/
+https://www.docmeter.app/
